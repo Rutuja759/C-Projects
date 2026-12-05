@@ -13,5 +13,7 @@ int main()
 }
 int sum (int n)
 { 
+    int i;
+    if (i == 15) 
      return n*(n+1)/2 ;
 }
