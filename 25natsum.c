@@ -1,19 +1,14 @@
 #include<stdio.h>
-int sum(int) ;
+
+int sum(int n);
+
 int main()
 {
-  int i,n=1;
-  for ( i=1;i<=15;i++)
-  {
-    printf("%d\n",sum (n));
-    n++ ;
-
-  }
-  return 0;
+    printf("%d\n", sum(15));
+    return 0;
 }
-int sum (int n)
-{ 
-    int i;
-    if (i == 15) 
-     return n*(n+1)/2 ;
+
+int sum(int n)
+{
+    return n * (n + 1) / 2;
 }
