@@ -11,7 +11,8 @@ int main()
          case 3:
          printf("I am in case 3\n");
          default:
-         printf("I am in default case\n");
+         printf("I am in default case take me out of this !\n");
+
     }
     return 0;
 }
