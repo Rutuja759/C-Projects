@@ -8,6 +8,7 @@ int main()
     {
         printf("%d ",fibo(n));
         n++;
+        printf("Goodbye!");
     }
     return 0;
 
