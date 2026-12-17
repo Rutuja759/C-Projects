@@ -10,10 +10,10 @@ int main()
     scanf("%d",&r);
     Ac=(3.14*r*r);
     Pc=2*3.14*r;
-    printf("Area of Rectangle is %d\n",Ar);
-    printf("Perimeter of Rectangle is %d\n",Pr);
-    printf("Area of Circle is %d\n",Ac);
-    printf("Perimeter of Circle is %d\n",Pc);
+    printf("Area of Rectangle is: %d\n",Ar);
+    printf("Perimeter of Rectangle is: %d\n",Pr);
+    printf("Area of Circle is: %d\n",Ac);
+    printf("Perimeter of Circle is: %d\n",Pc);
     return 0;
 
 
