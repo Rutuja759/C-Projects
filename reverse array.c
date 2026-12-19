@@ -1,11 +1,15 @@
 #include<stdio.h>
 int main()
 {
-    int a = [1 2 3 4 ];
-    printf arr3;
-    printf arr2;
-    printf arr1;
-    printf arr0;
-    return 0;
+    int arr1[5],arr2[5],i,j ;
+    printf ("\nEnter 5 elements of array:\n") ;
+    for(i=0 ;i<=4 ; i++ )
+    scanf("%d",&arr1[i]);
+    for(i=0,j=4;i<=4;i++,j--)
+    arr2[j]=arr1[i] ;
+    printf ("Elements in reverse order : \n");
+    for (i=0 ; i<=4 ; i++)
+    printf("%d\t",arr2[i]);
+     return 0;
 
 }
