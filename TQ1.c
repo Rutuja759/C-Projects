@@ -1,11 +1,13 @@
 #include<stdio.h>
-//area of square
+#include <math.h>
 int main()
 {
-    int side;
-    printf("Enter the side of square:");
-    scanf("%d",&side);
-    printf("Area of square:%d",side*side);
-    return 0;
+   // program to find average of three numbers
+   float a,b,c,average;
+   printf (" Enter any three numbers");
+   scanf("%f %f %f",&a,&b,&c);
+   average = (a+b+c)/3;
+   printf("AVERAGE OF THE NUMBERS :%f\n",average);
 
+    return 0;
 }
