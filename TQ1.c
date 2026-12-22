@@ -2,12 +2,18 @@
 #include <math.h>
 int main()
 {
-   // program to find average of three numbers
-   float a,b,c,average;
-   printf (" Enter any three numbers");
-   scanf("%f %f %f",&a,&b,&c);
-   average = (a+b+c)/3;
-   printf("AVERAGE OF THE NUMBERS :%f\n",average);
+  //Write a program to check if a given character is digit or not
+  char ch;
+  printf("Enter a character:");
+  scanf("%c", &ch);
+  if(ch>='0' && ch<='9' ) /*Here i had made a mistake eaarlier by not writing 0 
+  and 9 in '' because i was comparing a character to integer?*/
+  {
+    printf("%c is a digit",ch);
 
-    return 0;
+  }
+  else{
+    printf("%c is not a digit",ch);
+  }
+ return 0;
 }
