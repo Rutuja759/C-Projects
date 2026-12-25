@@ -2,18 +2,27 @@
 int main()
 {
   int num;
-  int nof;
-  int s;
+  int isPrime = 1;
  printf("Enter a number ");
  scanf("%d",&num);
- for(int i=1;i<=num;i++){
- s =  num % i;
+if(num<=1)
+{
+  isPrime = 0;
 }
- 
- if (s==0){
- printf("Not a Prime number");
-}else{
-  printf("prime number");
+else {
+  for (int i =2; i<num; i++)
+  {
+    if(num% i==0){
+      isPrime = 0;
+      break;
+    }
+  }
 }
-return 0;
+if(isPrime == 0){
+  printf("Not a prime number");
+  }
+  else{
+    printf("Prime Number");
+  }
+  return 0;
  }
