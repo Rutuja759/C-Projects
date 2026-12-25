@@ -1,12 +1,10 @@
 #include <stdio.h>
 int main()
 {
-  int n;
-  printf("Enter a number:");
-  scanf("%d",&n);
-  for(int i=10; i>=1;i--){
-    printf("%d\n",n*i);
-  }
- 
+  for (int i=1;i<=4;i++){
+    
+      printf("* * * * * *\n");
+    }
+  
 return 0;
 }
