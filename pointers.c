@@ -1,17 +1,21 @@
 #include<stdio.h>
-long SOD(long n);
+#include<string.h>
+
+const char* wth(char str[]);
 int main(){
-    long n= 2345;
-    printf("Sum of digits is :%ld",SOD(n));
-   
-    return 0;
+char str[20];
+printf("Enter weather summer or winter: ");
+scanf("%s",str);
+printf("It is %s\n",wth(str));
+return 0;
 }
-long SOD(long n){
-    if (n==0)
-    return 0;
-    if (n==1)
-    return 1;
-    int d=n%10;
-    n=n/10;
-    return n;
+const char* wth(char str[]){
+    if (strcmp(str,"summer")==0){
+    return "Hot";
+    }
+   if (strcmp(str,"winter")==0){
+    return "Cold" ;
+
+   }return "Unknown";//Fallback if user types something else
+
 }
