@@ -1,13 +1,9 @@
 #include<stdio.h>
-void calculatePrice(float value);
+#include<math.h>
 int main(){
-    float value =100.0;
-    calculatePrice(value);
-    printf("value is : %f",value);
-    return 0;
-    
-}
-void calculatePrice( float value){
- value =value + (value*0.18);
- printf("Final price :%f\n",value);
+    long number;
+    printf("Enter a number:");
+    scanf("%d",&number);
+    long long square = pow(number,2);
+    printf("square is:%lld",square);
 }
