@@ -5,5 +5,6 @@ int main(){
   float *ptr = &price;
   ptr++;
   printf(ptr++);
+  printf(ptr--);
  return 0;
 }
